@@ -78,7 +78,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const copyBtns = document.querySelectorAll('.js-copy-email');
   const toast = document.getElementById('toast-notification');
   const emailResponses = [
-    'lnk.liyannk@gmail.com copied! Now go send that email. ✉️',
+    'hello@liyannk.cv copied! Now go send that email. ✉️',
     'Email copied to clipboard! No spam please. ☕',
     'Copied! Ready to talk code or coffee. 🚀'
   ];
@@ -86,13 +86,13 @@ document.addEventListener('DOMContentLoaded', () => {
   copyBtns.forEach((btn) => {
     btn.addEventListener('click', (e) => {
       e.preventDefault();
-      const email = 'lnk.liyannk@gmail.com';
+      const email = 'hello@liyannk.cv';
       const randomResponse = emailResponses[Math.floor(Math.random() * emailResponses.length)];
       
       navigator.clipboard.writeText(email).then(() => {
         showToast(randomResponse);
       }).catch(() => {
-        showToast('Email: lnk.liyannk@gmail.com');
+        showToast('Email: hello@liyannk.cv');
       });
     });
   });
